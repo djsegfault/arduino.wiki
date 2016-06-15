@@ -8,14 +8,17 @@ This project is developed by David Kramer (djsegfault on github) to use an Ardui
 * Analog light control (PWM output)
    * I use NPN Power MOSFETs to control a strip of RGB LEDs
 * Sequencing (sequential light patterns)
-   * Program a series of patterns to turn channels to different pannels
-* Color organ (lights responding to music using an MSGEQ7 board
+   * Program a series of patterns to turn channels to different patterns
+* Lighting cues
+   * Program in a series of lighting transitions and trigger (forward/next buttons, serial input, etc) as would be used in a theater
+* Color organ (lights responding to music frequencies using an MSGEQ7 board
 * PS/2 keyboard control
    * In order to cheaply add the dozens of switches needed, I added a PS/2 keyboard, which connects right to the Arduino board
    * The keyboard map is configurable
-   * The keyboard code can be disabled
+   * The keyboard code can be disabled at compile-time if you don't plan on using this functionality
 * Bluetooth control 
-   *Still in design stages, but you should be able to control it from a phone or tablet
+   * **Still in design stages**, but you should be able to control it from a phone or tablet
+* Multiple simultaneous control types: The same channel can be controlled by a sequencer, a color organ, the keyboard,...
 * Professionally written software
    * Unit tests for low level functionality
    * Objects created for encapsulation and reuse
@@ -60,6 +63,7 @@ All parts of the project software are tracked in !GitHub
 
 ## Future releases
 * **2.0**: Controlling the RGB using the PS/2 keyboard
+* **3.0**: Sequencers to run channels through a pattern at a configurable speed
 
 ---++ To to
 * Change all objects to use begin() instead of contstructors (*started*)
