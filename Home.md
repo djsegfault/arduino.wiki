@@ -47,10 +47,10 @@ This project is developed by David Kramer (djsegfault on github) to use an Ardui
 All parts of the project software are tracked in !GitHub
 * [[https://github.com/djsegfault/arduino/tree/master/libraries/LightBrightLib][LightBrightLib]]: This is the main library that does most of the work
 * [[https://github.com/djsegfault/arduino/tree/master/lightbright/LightBrightLibTest][Library unit tests]]: This is a series of unit tests for !LightBrightLib using arduinounit
-* [[https://github.com/djsegfault/arduino/tree/master/lightbright/LightBrightMain][Main Application]]: This is the application-specific code that glues everything together.  It also contains *LightBrightConfig.h* which is what makes the application so configurable.  You will most likely need to change this header file to match the pins you use, the number of digital and analog channels, etc.
+* [[https://github.com/djsegfault/arduino/tree/master/lightbright/LightBrightMain][Main Application]]: This is the application-specific code that glues everything together.  It also contains **LightBrightConfig.h** which is what makes the application so configurable.  You will most likely need to change this header file to match the pins you use, the number of digital and analog channels, etc.
 
 ## Third party libraries used
-* [[https://github.com/mmurdoch/arduinounit][ArduinoUnit]]: JUnit-style library for unit tests for !LightBrightLib
+* [[https://github.com/mmurdoch/arduinounit][ArduinoUnit]]: JUnit-style library for unit tests for LightBrightLib
 * [[http://playground.arduino.cc/Main/PS2Keyboard][PS2Keyboard]]: Reads keys from a PS/2 (NOT USB) keyboard so we have dozens of keys to work with, instead of using individual switches, which would be expensive and time-consuming to mount and wire.  Recognizing that everyone won't want to implement this solution, All of the keyboard code can be disabled in LightBrightConfig.h.
 * [[http://playground.arduino.cc/Code/Logging][Arduino-logging-library]]: Log4J-style logging, with logging levels.  The current level is defined in LightBrightConfig.h.  
    * *NOTE*: This library does not currently provide a mechanism for changing the current logging level, though the design makes that easy to do.   I plan on adding that functionality 
@@ -64,6 +64,6 @@ All parts of the project software are tracked in !GitHub
 ---++ To to
 * Change all objects to use begin() instead of contstructors (*started*)
 * !KeyboardHandler: Also clear digital  momentary statuses on keypress
-* Add unit tests to !KeyboardHandler
+* Add unit tests to KeyboardHandler
 
 
