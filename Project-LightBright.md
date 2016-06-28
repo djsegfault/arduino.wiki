@@ -65,9 +65,4 @@ All parts of the project software are tracked in !GitHub
 * **2.0**: Controlling the RGB using the PS/2 keyboard
 * **3.0**: Sequencers to run channels through a pattern at a configurable speed
 
----++ To to
-* Change all objects to use begin() instead of contstructors (*started*)
-* !KeyboardHandler: Also clear digital  momentary statuses on keypress
-* Add unit tests to KeyboardHandler
-
 
