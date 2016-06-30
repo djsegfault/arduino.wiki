@@ -45,7 +45,7 @@ This project is developed by David Kramer (djsegfault on github) to use an Ardui
 * Euro-style barrier strips (Philmore brand) for high voltage connections
    * I like these because everything is covered in plastic, unlike the typical ones with large exposed screws.
 
-<a href="//imgur.com/a/1HVED" target="_new">View photo album of the hardware</a>
+<a href="//imgur.com/a/1HVED" target="_blank">View photo album of the hardware</a>
 
 ## Software
 All parts of the project software are tracked in !GitHub
