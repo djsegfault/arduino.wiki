@@ -65,4 +65,4 @@ All parts of the project software are tracked in !GitHub
 * **2.0**: Controlling the RGB using the PS/2 keyboard
 * **3.0**: Sequencers to run channels through a pattern at a configurable speed
 
-
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/1Rlz8"><a href="//imgur.com/a/1Rlz8">View images on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
