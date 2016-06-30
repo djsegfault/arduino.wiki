@@ -45,6 +45,7 @@ This project is developed by David Kramer (djsegfault on github) to use an Ardui
 * Euro-style barrier strips (Philmore brand) for high voltage connections
    * I like these because everything is covered in plastic, unlike the typical ones with large exposed screws.
 
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/1HVED"><a href="//imgur.com/a/1HVED" target="_new">View photo album of the hardware</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 ## Software
 All parts of the project software are tracked in !GitHub
@@ -59,10 +60,9 @@ All parts of the project software are tracked in !GitHub
    * *NOTE*: This library does not currently provide a mechanism for changing the current logging level, though the design makes that easy to do.   I plan on adding that functionality 
 
 ## Releases
-* **1.0**: 06/15/2016 Controlling DigitalChannels relays using the PS/2 keyboard
+* **1.0**: 06/30/2016 Controlling DigitalChannels relays using the PS/2 keyboard
 
 ## Future releases
 * **2.0**: Controlling the RGB using the PS/2 keyboard
 * **3.0**: Sequencers to run channels through a pattern at a configurable speed
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/1Rlz8"><a href="//imgur.com/a/1Rlz8">View images on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
